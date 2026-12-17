@@ -1,0 +1,11 @@
+{
+ "path":      {"name":"Path","w":1,"h":1,"cost":1000,"hint":"Drag to lay paths. Link the entrance to a stage."},
+ "entrance":  {"name":"Entrance","w":2,"h":1,"cost":15000,"hint":"The crowd arrives on a path beside this gate."},
+ "stage":     {"name":"Stage","w":3,"h":2,"cost":70000,"hint":"Connect a path to any edge for the audience."},
+ "food":      {"name":"Food stall","w":2,"h":1,"cost":20000,"hint":"Sells meals for £8 to hungry guests."},
+ "toilet":    {"name":"Toilet","w":1,"h":1,"cost":8000,"hint":"Free relief for guests on a connected path."},
+ "water":     {"name":"Water","w":1,"h":1,"cost":6000,"hint":"Free refills for thirsty guests."},
+ "bin":       {"name":"Bin","w":1,"h":1,"cost":2000,"hint":"Site fixture. Waste collection comes later."},
+ "generator": {"name":"Generator","w":2,"h":1,"cost":12000,"hint":"Site fixture. Power networks come later."},
+ "camping":   {"name":"Camping","w":2,"h":2,"cost":10000,"hint":"Pitch a tent. Overnight stays come later."}
+}

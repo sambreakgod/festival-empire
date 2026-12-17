@@ -1,0 +1,14 @@
+{
+ "gull":{"name":"Gull Parade","genre":"Rock","fee":18000},
+ "clay":{"name":"Clay Static","genre":"Rock","fee":24000},
+ "rag":{"name":"Ragged Satellites","genre":"Rock","fee":31000},
+ "fern":{"name":"Fern Voltage","genre":"Rock","fee":45000},
+ "kilo":{"name":"Kilo Orchard","genre":"Techno","fee":16000},
+ "neon":{"name":"Neon Fallow","genre":"Techno","fee":27000},
+ "veil":{"name":"Veil Circuit","genre":"Techno","fee":36000},
+ "voss":{"name":"Voss Meridian","genre":"Techno","fee":42000},
+ "loom":{"name":"Loom Breaks","genre":"Drum & bass","fee":15000},
+ "otter":{"name":"Otter FMX","genre":"Drum & bass","fee":23000},
+ "moss":{"name":"Moss Repeater","genre":"Drum & bass","fee":30000},
+ "flux":{"name":"Amber Fluxline","genre":"Drum & bass","fee":40000}
+}
